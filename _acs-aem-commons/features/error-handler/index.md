@@ -56,7 +56,7 @@ Create the overlay for 404.jsp
 
 {% highlight jsp %}
 <%@page session="false"%><%
-%><%@include file="/apps/acs-commons/components/utilities/errorpagehandler/404.jsp" %>
+%><%@forward file="/apps/acs-commons/components/utilities/errorpagehandler/404.jsp" %>
 {% endhighlight %}
 
 
@@ -66,7 +66,7 @@ Then create the overlay for the default.jsp
 
 {% highlight jsp %}
 <%@page session="false"%><%
-%><%@include file="/apps/acs-commons/components/utilities/errorpagehandler/default.jsp" %>
+%><%@forward file="/apps/acs-commons/components/utilities/errorpagehandler/default.jsp" %>
 {% endhighlight %}
 
 * In your base page implementation, add the following `cq:Widget` to the Page Properties dialog
